@@ -141,8 +141,7 @@ export const DATA = {
           },
         ],
         image: "",
-        video:
-          "https://pub-83c5db439b40468498f97946200806f7.r2.dev/chat-collect.mp4",
+        video: "/uysm-escrow.mp4",
       },
         {
       title: "Server Room Monitoring System",
